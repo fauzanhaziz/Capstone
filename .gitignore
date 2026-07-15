@@ -1,0 +1,36 @@
+# ========================
+# PYTHON / DJANGO BACKEND
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Lingkungan Virtual (Virtual Environment)
+venv/
+env/
+.venv/
+Scripts/
+
+# Database Lokal (Jika pakai SQLite saat testing)
+db.sqlite3
+db.sqlite3-journal
+
+# File Rahasia & Environment Variables
+.env
+.env.backend
+*.log
+
+# Model Machine Learning & Cache (Jika file terlalu besar > 100MB)
+# models/*.pkl
+# models/*.cbm
+
+# ========================
+# FOLDER DATA (Perhatian Khusus)
+# ========================
+# Jika folder 'data/' berisi file dataset mentah (CSV/Excel) yang ukurannya
+# lebih dari 100MB, hilangkan tanda pagar (#) di bawah ini agar Github tidak menolak Push Anda:
+# data/*.csv
+# data/*.xlsx
+
+*.csv
+data/raw/
